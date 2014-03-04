@@ -15,7 +15,8 @@ Optional:
 - an HMC5883L i2c compass.
 - a MinimOSD board loaded with [GhettOSD](https://github.com/KipK/GhettOSD)
 
-## Wiring Schemes
+## Wiring
+**Warning:** DO NOT power your servo nor minimOSD from your Mega or Teensy board. Use external 5V/Gnd from the ubec directly. You should do the same for the LCD too.
 
 ### Teensy++2
 ![Teensy++2 setup](https://imagizer.imageshack.us/v2/833x625q90/138/ts89.png)
