@@ -2,13 +2,18 @@
 The ultimate antenna tracker for opensourced uav projects
 
 ## Features
-
-* Compatible protocols:
+* Support Arduino Mega 2560 or Teensy++2 boards ( Teensy only have one serial, softserial is used for osd output. Mega already have many hardware uart available )
+* Handle protocols from most opensource flightcontroller:
   * UAVTalk: OpenPilot; Taulabs
   * MAVLink: Arducopter, Arduplane, PixHawk, Autoquad
   * MSP:     Multiwii, Baseflight
-  * LTM:     LightTelemetry is an internal protocol optimized for low baudrate links ( 1200/2400 baud )
-              Supported in Taulabs & Baseflight ( fork from my github repo ).
+* Internal Protocol optimized for really low baudrate links ( works well with 1200 bauds )
+    LightTelemetry (LTM) send enough data for a full ground osd or gcs software. 
+    Supported in Taulabs & Baseflight fork from my github repo:
+        * Taulabs: https://github.com/KipK/TauLabs/tree/ltmenabled ( ltmenabled branch activate ltm modules by default for all boards. LTM is also merged in official Taulabs tree. You need to enable it for your board before compiling )
+        * Baseflight: https://github.com/KipK/baseflight/tree/LTelemetry ( use LTelemetry branch )
+        * Compiled binaries: https://docs.google.com/folderview?id=0B3Tguk9Y4xCaRHNaMWozLXFNYnM&usp=docslist_api#
+ 
 
 *  Antenna Tracker: 
    Handles different types of pan/tilt configuration:
@@ -26,4 +31,6 @@ The ultimate antenna tracker for opensourced uav projects
     * use compass from the uav. Point your it to the same direction as antenna.                
     * use internal HMC5883 compass reading
       
+ * Ground based On Screen Display (GhettOSD)
+   Add your Minimosd hardware to the Ghettostation, load it with GhettOSD, and do not care of wiring an osd on all your  r/c stuff anymore.
  
