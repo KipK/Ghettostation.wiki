@@ -15,5 +15,6 @@ The ultimate antenna tracker for opensourced uav projects
        * 360° Pan | 90° Tilt
        * 180° Pan | 180° Tilt
        * any other custom configuration 
+
    **Warning:** Do not work with continuous servo. You need normal r/c servo
  
