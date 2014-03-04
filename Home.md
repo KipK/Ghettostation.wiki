@@ -8,16 +8,12 @@ The ultimate antenna tracker for opensourced uav projects
   * MAVLink: Arducopter, Arduplane, PixHawk, Autoquad
   * MSP:     Multiwii, Baseflight
 * Internal Protocol optimized for really low baudrate links ( works well with 1200 bauds )
+LightTelemetry (LTM) send enough data for a full ground osd or gcs software. 
 
-    LightTelemetry (LTM) send enough data for a full ground osd or gcs software. 
-
-    Supported in Taulabs & Baseflight fork from my github repo:
-
-        * [Taulabs](https://github.com/KipK/TauLabs/tree/ltmenabled) (ltmenabled branch activate ltm modules by default for all boards. LTM is also merged in official Taulabs tree. You need to enable it for your board before compiling)
-
-        * [Baseflight (naze32)](https://github.com/KipK/baseflight/tree/LTelemetry) (use LTelemetry branch)
-
-        * [Compiled binaries](https://docs.google.com/folderview?id=0B3Tguk9Y4xCaRHNaMWozLXFNYnM&usp=docslist_api)
+Supported in Taulabs & Baseflight fork from my github repo:
+  *  [Taulabs](https://github.com/KipK/TauLabs/tree/ltmenabled) : ltmenabled branch activate ltm modules by default for all boards. LTM is also merged in official Taulabs tree. You need to enable it for your board before compiling.
+  *  [Baseflight (naze32)](https://github.com/KipK/baseflight/tree/LTelemetry) : use LTelemetry branch
+  *  [Compiled binaries](https://docs.google.com/folderview?id=0B3Tguk9Y4xCaRHNaMWozLXFNYnM&usp=docslist_api. : Taulabs & Baseflight builds with LTM enabled
  
 
 *  Antenna Tracker: 
