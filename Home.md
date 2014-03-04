@@ -13,11 +13,11 @@ The ultimate antenna tracker for opensourced uav projects
 
     Supported in Taulabs & Baseflight fork from my github repo:
 
-        * Taulabs: https://github.com/KipK/TauLabs/tree/ltmenabled ( ltmenabled branch activate ltm modules by default for all boards. LTM is also merged in official Taulabs tree. You need to enable it for your board before compiling )
+        * [Taulabs](https://github.com/KipK/TauLabs/tree/ltmenabled) (ltmenabled branch activate ltm modules by default for all boards. LTM is also merged in official Taulabs tree. You need to enable it for your board before compiling)
 
-        * Baseflight: https://github.com/KipK/baseflight/tree/LTelemetry ( use LTelemetry branch )
+        * [Baseflight (naze32)](https://github.com/KipK/baseflight/tree/LTelemetry) (use LTelemetry branch)
 
-        * Compiled binaries: https://docs.google.com/folderview?id=0B3Tguk9Y4xCaRHNaMWozLXFNYnM&usp=docslist_api#
+        * [Compiled binaries](https://docs.google.com/folderview?id=0B3Tguk9Y4xCaRHNaMWozLXFNYnM&usp=docslist_api)
  
 
 *  Antenna Tracker: 
@@ -31,7 +31,9 @@ The ultimate antenna tracker for opensourced uav projects
    **Warning:** Do not work with continuous servo. You need normal r/c servos.
 
 * Easy configuration trough LCD menu
+
 * 4 bank of settings to handle different kind of antenna mounts, or telemetry/baudrate settings.
+
 * 4 different ways of configuring home heading reference:
     * calculation from home pos & uav pos. Put your uav 20m away straight to your antenna.        
     * manually enter the heading reference (use your smartphone compass)       
