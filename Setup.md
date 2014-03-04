@@ -17,3 +17,9 @@ Optional:
 
 ## Wiring Schemes
 
+### Teensy++2
+![Teensy++2 setup](https://imagizer.imageshack.us/v2/833x625q90/138/ts89.png)
+
+### Mega 2560
+![Mega2560 setup](https://imagizer.imageshack.us/v2/833x625q90/23/jabt.png)
+
