@@ -1,5 +1,5 @@
 #**Ghettostation** 
-The ultimate antenna tracker for opensourced uav projects
+Groundstation antenna tracker for opensourced uav projects
 
 ## Features
 * Support Arduino Mega 2560 or Teensy++2 boards ( Teensy only have one serial, softserial is used for osd output. Mega already have many hardware uart available )
@@ -17,14 +17,14 @@ Supported in Taulabs & Baseflight fork from my github repo:
  
 
 *  Antenna Tracker: 
-
+   .
    Handles different types of pan/tilt configuration:
 
        * 360° Pan | 90° Tilt
        * 180° Pan | 180° Tilt
-       * any other custom configuration 
+       * any other custom configuration
 
-   **Warning:** Do not work with continuous servo. You need normal r/c servos.
+**Warning:** Do not work with continuous servo. You need normal r/c servos.
 
 * Easy configuration trough LCD menu
 
@@ -37,5 +37,5 @@ Supported in Taulabs & Baseflight fork from my github repo:
     * use internal HMC5883 compass reading
       
  * Ground based On Screen Display (GhettOSD)
-   Add your Minimosd hardware to the Ghettostation, load it with GhettOSD, and do not care of wiring an osd on all your  r/c stuff anymore.
+   Add your Minimosd hardware to the Ghettostation, load it with GhettOSD, and do not care of wiring an osd on all your r/c stuff anymore.
  
