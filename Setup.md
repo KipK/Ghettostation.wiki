@@ -8,7 +8,7 @@ Anything that can bring back some telemetry data to the ground
 Can be Xbee, 3DR modules, Openlrsng, Oplinks, Audio FSK modems
 - a 5V voltage regulator capable of drawing enough amps for your servos + electronics.
 - an I2C 4x20 LCD screen.
-Cheapest & best one is from [http://www.hobbyking.com/hobbyking/store/__26852__IIC_I2C_TWI_Serial_2004_20x4_LCD_Module_Shield_For_Arduino_UNO_MEGA_R3.html](HobbyKing): <br>
+Cheapest & best one is from [HobbyKing](http://www.hobbyking.com/hobbyking/store/__26852__IIC_I2C_TWI_Serial_2004_20x4_LCD_Module_Shield_For_Arduino_UNO_MEGA_R3.html): <br>
 Supported: I2C TWI Serial 2004 , LCD03, LCD05, Arduino-IIC-LCD, GY-LCD-V1
 
 Optional:
