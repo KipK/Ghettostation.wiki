@@ -1,4 +1,3 @@
-## Features
 * Support Arduino Mega 2560 or Teensy++2 boards ( Teensy only have one serial, softserial is used for osd output. Mega already have many hardware uart available )
 * Handle protocols from most opensource flightcontroller:
   * UAVTalk: OpenPilot; Taulabs
