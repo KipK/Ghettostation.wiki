@@ -19,5 +19,20 @@ Read all the comments, to understand what those settings are for.
 
 Ghettostation load at startup the latest settings profile loaded.
 For the first power-up it will start with first profile with default values. 
-Go in the configuration menu, and set your servos endpoints & angle settings.
-You will see your servo moving in the wanted direciton while configuring them.
+Go in the **"Config"** menu, and set your servos endpoints & angle settings.
+When configured it will save them in the actual loaded profile.
+
+You have 4 different settings profiles you can use.
+Change profile from the **"Switch Settings"**. Then configure the other profile according to your needs to.
+
+### Menu Settings
+* SERVOS
+ * PAN/TILT 
+  * MINPWM
+  * MAXPWM
+  * MINANGLE
+  * MAXANGLE
+ * TEST
+* TELEMETRY
+* BAUDRATE
+* SWITCH SETTINGS
