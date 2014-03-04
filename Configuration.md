@@ -26,12 +26,11 @@ You have 4 different settings profiles you can use.
 Change profile from the **"Switch Settings"**. Then configure the other profile according to your needs to.
 
 ### Menu Settings
-* SERVOS
- * PAN/TILT 
-  * MINPWM
-  * MAXPWM
-  * MINANGLE
-  * MAXANGLE
+* SERVOS -> PAN/TILT 
+  * MINPWM:   pwm value for max PAN counter clockwise rotation or min TILT position.
+  * MAXPWM:   pwm value for max PAN clockwise rotation or max TILT position.
+  * MINANGLE: PAN angle counter clockwise from neutral or min TILT angle relative to horizon gave by MINPWM value. (always positive for PAN, can be negative for TILT if your antenna can point to the ground)
+  * MAXANGLE: PAN angle clockwise from neutral or max TILT angle gave by MAXPWM value. (always positive)
  * TEST
 * TELEMETRY
 * BAUDRATE
