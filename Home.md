@@ -1,5 +1,8 @@
 #**Ghettostation** 
-Groundstation & antenna tracker for opensourced uav projects
+Antenna tracker & ground OSD for opensourced uav projects.
+
+Protocols:
+Mavlink (Ardupilot / Autoquad/ PixHawk/ ...), UAVTalk (OpenPilot / Taulabs), MSP (Multiwii), LTM (LightTelemetry)
 
 * [FEATURES](https://github.com/KipK/Ghettostation/wiki/Features)
 * [HARDWARE SETUP](https://github.com/KipK/Ghettostation/wiki/Hardware-Setup)
