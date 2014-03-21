@@ -29,6 +29,6 @@ LightTelemetry (LTM) send enough data for a full ground osd or gcs software.
 
 <br>
 **GhettoProxy:**
-<br>
+<br><br>
 This software for Arduino mini converts UAVTalk/MavLink/MSP/NMEA/UBLOX/MTK protocols to LTM.
 Should be used on your UAV to send LTM over low baudrate telemetry link ( Audio modem / OpenLRSng / RF modules )
