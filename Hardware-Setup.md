@@ -1,6 +1,6 @@
 ## What's needed
 
-- Arduino Mega2560 compatible or [Teensy++2](https://www.pjrc.com/store/teensypp.html)
+- Arduino Mega 1280/2560 compatible or [Teensy++2](https://www.pjrc.com/store/teensypp.html)
 - 2 servos ( If you use a 180° for the pan axis, you will need a 180° one for the tilt axis to cover 360°. If you use a 360° servo for pan, then a 90° servo is sufficient for tilt. )
 - 3 push buttons
 - A serial wireless link with your UAV.
