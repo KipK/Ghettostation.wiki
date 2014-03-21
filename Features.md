@@ -28,7 +28,7 @@ LightTelemetry (LTM) send enough data for a full ground osd or gcs software.
 <br>Wire  Minimosd Rx to Ghettostation output port, and do not care of mounting an osd on all your r/c stuff anymore. 
 
 <br>
-**GhettoProxy**
+**GhettoProxy:**
 <br>
 This software for Arduino mini converts UAVTalk/MavLink/MSP/NMEA/UBLOX/MTK protocols to LTM.
 Should be used on your UAV to send LTM over low baudrate telemetry link ( Audio modem / OpenLRSng / RF modules )
