@@ -18,7 +18,7 @@ LightTelemetry (LTM) send enough data for a full ground osd or gcs software.
   *  [Baseflight (naze32)](https://github.com/KipK/baseflight/tree/LTelemetry) : use LTelemetry branch
   *  [Compiled binaries](https://docs.google.com/folderview?id=0B3Tguk9Y4xCaRHNaMWozLXFNYnM&usp=docslist_api) : Taulabs & Baseflight builds with LTM enabled
 * Convert & output LightTelemetry data for ground OSD ( GhettOSD )
-* Support **Arduino Mega 2560** or **Teensy++2** boards ( Teensy++2 only have one serial,so softserial is used for osd output. Mega already have many hardware uart available => better )<br>
+* Support **Arduino Mega 1280/2560** or **Teensy++2** boards ( Teensy++2 only have one serial,so softserial is used for osd output. Mega already have many hardware uart available => better )<br>
 
 **GhettOSD:**
 <br>
