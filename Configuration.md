@@ -25,6 +25,10 @@ When configured it will save them in the actual loaded profile.
 You have 4 different settings profiles you can use.
 Change profile from the **"Switch Settings"**. Then configure the other profile according to your needs to.
 
+**Navigate through LCD menu:**
+To navigate on the menu use the left/right keys to get up/down or change values, and enter to validate. 
+Going back is done by pressing Enter more than a second.
+
 ### Menu Settings
 * SERVOS -> PAN/TILT 
  * MINPWM:   pwm value for max PAN counter clockwise rotation or min TILT position.
