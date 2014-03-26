@@ -18,9 +18,12 @@ If you plan to attach lot of thing on the tilt axis (like video Rx & diversity b
 Here are the 2 GS I've built, one of each. You can compare.
 
 **180°/180°**
-YT("http://http://www.youtube.com/watch?v=tiO4YCX7hJo", print = TRUE)
+
+[![180°/180°](http://img.youtube.com/vi/tiO4YCX7hJo/0.jpg)](http://www.youtube.com/watch?v=tiO4YCX7hJo)
 
 **360°/90°**
-YT("http://www.youtube.com/watch?v=0HWxrGQCtpU", print = TRUE)
+
+[![360°/90°](http://img.youtube.com/vi/0HWxrGQCtpU/0.jpg)](http://www.youtube.com/watch?v=0HWxrGQCtpU)
+
 
 
