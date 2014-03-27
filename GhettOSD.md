@@ -19,4 +19,4 @@ As soon as the Ghettostation receives valid telemetry data, GhettOSD will displa
 
 
 Video:
-[(https://secure-b.vimeocdn.com/ts/469/309/469309531_295.jpg)](https://vimeo.com/90241529)
+[![GhettOSD video](https://secure-b.vimeocdn.com/ts/469/309/469309531_295.jpg)](https://vimeo.com/90241529)
