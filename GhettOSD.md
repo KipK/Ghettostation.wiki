@@ -17,3 +17,6 @@ Teensy only have one uart port so we need to use SoftwareSerial for that.
 
 As soon as the Ghettostation receives valid telemetry data, GhettOSD will displays them on screen.
 
+
+Video:
+(https://secure-b.vimeocdn.com/ts/469/309/469309531_295.jpg)](https://vimeo.com/90241529)
