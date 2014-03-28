@@ -11,6 +11,8 @@
   * **UAVTalk**: OpenPilot; Taulabs
   * **MAVLink**: Arducopter, Arduplane, PixHawk, Autoquad
   * **MSP**:     Multiwii, Baseflight
+  * **NMEA**:    GPS NMEA ASCII protocol
+  * **UBLOX**:   GPS UBLOX binary protocol
 * Internal Protocol optimized for really low baudrate links ( works well with 1200 bauds )
 LightTelemetry (LTM) send enough data for a full ground osd or gcs software. 
 <br>Supported in Taulabs & Baseflight fork from my github repo:
