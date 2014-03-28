@@ -11,7 +11,15 @@ LTM fits low baudrates transmission like 1200/2400 bauds so this can be used to 
 
 Hardware: Any Atmega328P arduino. Arduino mini recommended
 
-Telemetry Input: UART Tx/Rx serial port <br>
-LTM Output: pin D9 ( tx only )
+**Configuration:**
+
+Edit the Config.h according to your own needs.
+
+**Wiring:**<br>
+
+* Telemetry Input: pad Tx0/Rx1 ( Tx0 not needed if listening only)<br>
+* LTM Output:      pad D9 (act as Tx and goes to your wireless serial transmission)<br>
+
+
 
 ##############################################################################
