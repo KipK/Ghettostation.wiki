@@ -8,7 +8,6 @@ LTM fits low baudrates transmission like 1200/2400 bauds so this can be used to 
  - Multiwii MSP
  - GPS NMEA (ascii) 
  - GPS UBlox (binary)
- - GPS MTK (binary)
 
 Hardware: Any Atmega328P arduino. Arduino mini recommended
 
