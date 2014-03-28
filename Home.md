@@ -2,12 +2,12 @@
 Antenna tracker & ground OSD for opensource uav projects.
 
 Protocols:
-Mavlink (Ardupilot / Autoquad/ PixHawk/ ...)
-UAVTalk (OpenPilot / Taulabs)
-MSP (Multiwii)
-LTM (Internal Ghettostation light protocol)
-NMEA (NMEA GPS ASCII)
-UBLOX (UBLOX GPS binary)
+Mavlink (Ardupilot / Autoquad/ PixHawk/ ...)<br>
+UAVTalk (OpenPilot / Taulabs)<br>
+MSP (Multiwii)<br>
+LTM (Internal Ghettostation light protocol)<br>
+NMEA (NMEA GPS ASCII)<br>
+UBLOX (UBLOX GPS binary)<br>
 
 * [FEATURES](https://github.com/KipK/Ghettostation/wiki/Features)
 * [HARDWARE SETUP](https://github.com/KipK/Ghettostation/wiki/Hardware-Setup)
