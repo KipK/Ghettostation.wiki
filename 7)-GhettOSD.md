@@ -13,6 +13,7 @@ Solder jump the pads for powering it in 5V only (no need of dual power there).<b
 More info on powering minimosd with 5v only here: http://copter.ardupilot.com/wiki/common-minim-osd-quick-installation-guide/#OPTIONAL_setup_for_critical_cooling_conditions<br>
 
 And connect the minimosd Rx pad to your Mega uart2 Tx pad, or Teensy digital pin 14.
+(See wiring schemes [here](https://github.com/KipK/Ghettostation/wiki/2)-Hardware-Setup))
 Teensy only have one uart port so we need to use SoftwareSerial for that.
 
 As soon as the Ghettostation receives valid telemetry data, GhettOSD will displays them on screen.
