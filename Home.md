@@ -9,7 +9,7 @@ LTM (Internal Ghettostation light protocol)<br>
 NMEA (NMEA GPS ASCII)<br>
 UBLOX (UBLOX GPS binary)<br>
 
-* [FEATURES](https://github.com/KipK/Ghettostation/wiki/1)--Features)
+* [FEATURES](https://github.com/KipK/Ghettostation/wiki/1\)--Features)--Features)
 * [HARDWARE SETUP](https://github.com/KipK/Ghettostation/wiki/2)-Hardware-Setup)
 * [CONFIGURATION](https://github.com/KipK/Ghettostation/wiki/3)-Configuration)
 * [TRACKER USAGE](https://github.com/KipK/Ghettostation/wiki/4)-Tracker-Usage)
