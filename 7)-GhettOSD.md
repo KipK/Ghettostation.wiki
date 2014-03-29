@@ -20,6 +20,7 @@ Refers to wiring schemes [here](https://github.com/KipK/Ghettostation/wiki/2)-Ha
 
 
 [Download GhettOSD](https://github.com/KipK/GhettOSD/archive/master.zip)
+
 Edit Config.h according to your needs & upload the sketche to minimosd hardware.
 Don't forget to activate OSD_OUTPUT on ghettostation.
 
