@@ -7,7 +7,7 @@ There's many advantage on this:
  - You can still try to bring back your plane in case of video loss.
 
 Solder jump the pads on the minimosd for powering it in 5V only (no needs of dual power there).<br>
-More info on powering minimosd with 5v only here: http://copter.ardupilot.com/wiki/common-minim-osd-quick-installation-guide/#OPTIONAL_setup_for_critical_cooling_conditions<br>
+More info on powering minimosd with 5v only [here](http://copter.ardupilot.com/wiki/common-minim-osd-quick-installation-guide/#OPTIONAL_setup_for_critical_cooling_conditions): <br>
 
 Install GhettOSD on the minimosd hardware: https://github.com/KipK/GhettOSD/archive/master.zip <br>
 Use provided GhettOSD Configurator to setup your OSD:
