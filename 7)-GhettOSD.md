@@ -21,4 +21,4 @@ Refers to wiring schemes [here](https://github.com/KipK/Ghettostation/wiki/2)-Ha
 As soon as the Ghettostation receives valid telemetry data, GhettOSD will displays them on screen.
 
 
-[![GhettOSD video](https://secure-b.vimeocdn.com/ts/469/309/469309531_295.jpg)](https://vimeo.com/90241529)
+[![GhettOSD video](http://imageshack.com/a/img853/6422/nlj7.png)](https://vimeo.com/90241529)
