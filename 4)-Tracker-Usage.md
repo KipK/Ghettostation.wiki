@@ -10,7 +10,7 @@ It then will ask to set the bearing. This is the reference to north your antenna
 
 **Set heading**<br>
 This step is needed for the Ghettostaiton to know where the north is.
-According to the bearing method you've choosen in the config.h it will ask you to:
+According to the bearing method you've choosen, it will ask you to:
  * BEARING_METHOD 1: put your UAV 20m away straight to your antenna orientation. 
  * BEARING_METHOD 2: manually enter the heading from your smartphone compass.
  * BEARING_METHOD 3: use compass from the uav. Point it to same direction than your antenna.
