@@ -21,6 +21,7 @@ LightTelemetry (LTM) send enough data for a full ground osd or gcs software.
   *  [Compiled binaries](https://docs.google.com/folderview?id=0B3Tguk9Y4xCaRHNaMWozLXFNYnM&usp=docslist_api) : Taulabs & Baseflight builds with LTM enabled
 * Convert & output LightTelemetry data for ground OSD ( GhettOSD )
 * Support **Arduino Mega 1280/2560** or **Teensy++2** boards ( Teensy++2 only have one serial,so softserial is used for osd output. Mega already have many hardware uart available => better )<br>
+* Battery voltage display & low voltage buzzer alarm
 
 **GhettOSD:**
 <br>
