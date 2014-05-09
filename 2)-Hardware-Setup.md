@@ -14,13 +14,15 @@ Supported: I2C TWI Serial 2004 , LCD03, LCD05, Arduino-IIC-LCD, GY-LCD-V1
 Optional:
 - an HMC5883L i2c compass.
 - a MinimOSD board loaded with [GhettOSD](https://github.com/KipK/GhettOSD)
+- Piezzo buzzer 5V.
+- a voltage divider for mesuring lipo voltage(you can use frsky voltage sensor if you're too lazy to make one)
 
 ## Wiring
 **Warning:** DO NOT power your servo nor minimOSD from your Mega or Teensy board. Use external 5V/Gnd from the ubec directly. You should do the same for the LCD too.
 
 ### Teensy++2
-![Teensy++2 setup](https://imagizer.imageshack.us/v2/833x625q90/138/ts89.png)
+![Teensy++2 setup](http://imageshack.com/a/img836/6499/a0zc.png)
 
 ### Mega 2560
-![Mega2560 setup](https://imagizer.imageshack.us/v2/833x625q90/23/jabt.png)
+![Mega2560 setup](http://imageshack.com/a/img835/5409/ymac.png)
 
