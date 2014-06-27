@@ -24,5 +24,5 @@ Optional:
 ![Teensy++2 setup](http://imageshack.com/a/img835/5409/ymac.png)
 
 ### Mega 2560
-![Mega2560 setup](http://imageshack.com/a/img836/6499/a0zc.png)
+![Mega2560 setup](http://imageshack.com/a/img823/5558/61k7.png)
 
