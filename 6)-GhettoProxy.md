@@ -20,7 +20,7 @@ Edit the Config.h according to your own needs.
 * Telemetry Input: pad Tx0/Rx1 ( Tx0 not needed if listening only)<br>
 * LTM Output:      pad D9 (act as Tx and goes to your wireless serial transmission)<br>
 
-![](http://imageshack.com/a/img23/4318/cd35.png)
+![](https://github.com/KipK/Ghettostation/blob/master/scheme-Ghettoproxy.png)
 
 
 
