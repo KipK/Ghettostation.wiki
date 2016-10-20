@@ -21,8 +21,8 @@ Optional:
 **Warning:** DO NOT power your servo nor minimOSD from your Mega or Teensy board. Use external 5V/Gnd from the ubec directly. You should do the same for the LCD too.
 
 ### Teensy++2
-![Teensy++2 setup](http://imageshack.com/a/img835/5409/ymac.png)
+![Teensy++2 setup](https://github.com/KipK/Ghettostation/blob/master/scheme-teensy.png)
 
 ### Mega 2560
-![Mega2560 setup](http://imageshack.com/a/img823/5558/61k7.png)
+![Mega2560 setup](https://github.com/KipK/Ghettostation/blob/master/scheme-mega.png)
 
